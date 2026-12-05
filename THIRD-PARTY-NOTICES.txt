@@ -50,9 +50,36 @@ PythonとWindows実行ファイルの構成要素
     licenses/LICENSE-PyInstaller.txt
     licenses/native/LICENSE-PyInstaller-zlib-1.3.2.txt
     https://pypi.org/project/pyinstaller/6.22.3/#files
-  Microsoft Visual C++ Runtime 14.38.33126.1
-    VCRUNTIME140.dll / VCRUNTIME140_1.dll
-    Windows実行ファイル版内の WINDOWS-RUNTIME-TERMS.txt および licenses/LICENSE-Python.txt のWindows追加条件
+Microsoft Visual C++ V14 Runtime 14.52.37029.0
+
+  vcruntime140.dll / vcruntime140_1.dll
+
+  対象アーキテクチャ：Windows x64
+
+  再配布元：Microsoft Visual Studio Community 2026（18.12.1）
+  VC/Redist/MSVC/14.52.37025/x64/Microsoft.VC145.CRT
+
+  同梱するDLLはMicrosoftの有効なデジタル署名を確認済みです。
+  実行ファイル内のDLLと再配布元のDLLのSHA256ハッシュ値が
+  一致することを確認しています。
+
+  再配布許諾：
+  Microsoft Visual Studio Community 2026 ライセンス条項 第8条
+  https://aka.ms/vs/18/redistribution
+
+  ランタイムのライセンス原文：
+  licenses/Visual-C-V14-License-Redistributable_and_Runtime_JPN.pdf
+  EULA ID：Cpp_v14_JPN.1041
+
+  詳細な利用条件および再配布条件：
+  WINDOWS-RUNTIME-TERMS.txt
+
+  CPythonに関するWindows追加条件：
+  licenses/LICENSE-Python.txt
+
+  本Windows実行ファイル版はWindows 10 / 11（x64）を対象とし、
+  Universal C Runtime（ucrtbase.dll）は同梱していません。
+  OSが提供するUniversal C Runtimeを使用します。
 
 Pythonパッケージ
   annotated-types 0.8.0            licenses/LICENSE-annotated-types-0.8.0.txt
