@@ -1,0 +1,87 @@
+知ってるっぽい人ジェネレーター v1.0.0
+Windows版のMicrosoftランタイム利用条件
+改訂日：2026年12月5日
+
+【対象】
+このWindows版（Windows 10・11、64bit）には、以下のMicrosoft Visual C++
+V14ランタイムが含まれます。
+
+  vcruntime140.dll
+  vcruntime140_1.dll
+  ファイルバージョン：14.52.37029.0（両ファイル共通）
+  Copyright Microsoft Corporation. All rights reserved.
+
+取得元：Microsoft Visual Studio Community 2026（18.12.1）
+  VC\Redist\MSVC\14.52.37025\x64\Microsoft.VC145.CRT
+
+ビルド時にMicrosoftの再配布用ディレクトリから取得し、EXE内部の
+両DLLのSHA-256が取得元と一致することを確認しています。
+ucrtbase.dllは同梱せず、Windows標準のUniversal C Runtimeを利用します。
+
+【利用者】
+このWindows版を使用する前に、本書および以下のMicrosoft公式ライセンス
+条項を読み、Microsoftランタイムに適用される条件に同意してください。
+同意しない場合は、このWindows版を使用しないでください。
+適用法が認める権利は引き続き適用されます。
+
+Microsoft Visual C++ V14 再頒布可能パッケージおよびランタイム
+日本語版（最終更新：2025年10月1日、EULA ID: Cpp_v14_JPN.1041）
+同梱文書：licenses/Visual-C-V14-License-Redistributable_and_Runtime_JPN.pdf
+最新版・他言語版：
+https://aka.ms/VisualStudioLicenses
+https://visualstudio.microsoft.com/ja/license-terms/
+
+Microsoftランタイムには、上記の公式条項が適用されます。技術的制限の
+回避、許諾されていない解析・頒布、通知の削除・変更、違法な使用等は、
+適用法および公式条項に定められた例外を除き認められません。
+保証の免責、責任の制限および貿易法に関する条件も公式条項に従います。
+
+【再配布者】
+ランタイムの利用許諾は、それ自体では再配布権を付与しません。
+このWindows版のMicrosoftランタイムの収録は、Visual Studio Community
+2026のライセンス条項第8条および同条が参照する頒布可能リストに基づきます。
+
+本アプリケーションの一部としてMicrosoftランタイムを再配布する場合は、
+適用される再配布許諾およびその条件に従ってください。本書は独立した
+Microsoftランタイムの配布や、無条件の再配布を許可するものではありません。
+
+再配布に際しては、適用される許諾の範囲内で、少なくとも以下の条件を
+遵守してください。
+
+・頒布可能コードを重要かつ主要な機能を備えたアプリケーションの一部として
+  配布し、再配布対象一覧に定められた条件に従うこと。
+・頒布者および外部のエンドユーザーに、適用されるVisual Studioの
+  ライセンス条項と同等以上に頒布可能コードを保護する条項への同意を求めること。
+・適用される契約に従い、頒布可能コードのみに基づく請求を除き、
+  アプリケーションの頒布または使用に関する請求（弁護士費用を含む）について
+  Microsoftを免責、防御および補償すること。
+・Microsoftおよびそのサプライヤーの通知を保持し、未リリースのコンポーネントを
+  頒布しないこと。Insiderチャネルで開発されたソフトウェアや未リリースの
+  コンポーネントに依存するソフトウェアの頒布制限にも従うこと。
+・Microsoftの商標をアプリケーション名に使用したり、Microsoftの公認・推奨を
+  示唆したりしないこと。
+・頒布可能コードに対する除外ライセンスの制限および適用される貿易法を遵守すること。
+
+Microsoft Visual Studio Community 2026（日本語版）
+最終更新：2025年10月1日、EULA ID: VS2026_Comm_JPN.1041
+https://visualstudio.microsoft.com/ja/license-terms/
+
+Microsoft公式の頒布可能リスト：
+https://aka.ms/vs/18/redistribution
+
+Microsoft Visual C++ファイルの再配布に関する公式資料：
+https://learn.microsoft.com/cpp/windows/redistributing-visual-cpp-files
+
+Python Windowsバイナリの追加条件についても、該当する範囲で遵守してください。
+参照：licenses/LICENSE-Python.txt の
+「Additional Conditions for this Windows binary build」
+
+【ライセンスの適用範囲】
+本プロジェクトの自作アプリケーションコードにはLICENSE-CODE.txtの
+MITライセンスが適用されます。MicrosoftランタイムにはMITライセンスは
+適用されません。その他の第三者コンポーネントには、それぞれのライセンスが
+適用されます。
+
+本書はMicrosoftの公式ライセンス条項を置き換えたり、変更したりするものでは
+ありません。Microsoftランタイムに関する権利および義務は、適用される
+Microsoft公式ライセンス条項に従います。

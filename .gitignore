@@ -1,0 +1,43 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+
+# Development caches
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+
+# PyInstaller outputs
+build/
+build_clean/
+build_minimal/
+build_redist/
+build_redist_win10_11/
+
+dist/
+dist_clean/
+dist_minimal/
+dist_redist/
+dist_redist_win10_11/
+
+spec_clean/
+spec_minimal/
+
+*.exe
+
+# Local settings and secrets
+.env
+.env.*
+!.env.example
+
+# Editor settings
+.vscode/
+.idea/
+
+# Windows system files
+Thumbs.db
+Desktop.ini
